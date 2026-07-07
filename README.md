@@ -1,3 +1,5 @@
+![Meta Competitor Ad Spy banner](./banner.png)
+
 # GTM Ad Library
 
 Small Node + TypeScript CLI scripts for GTM workflows on top of the SpreshApp public API.
