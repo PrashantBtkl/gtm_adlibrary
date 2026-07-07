@@ -14,6 +14,10 @@ Required environment variables:
 export SPRESHAPP_API_KEY=sk_sprs_xxx
 ```
 
+Get your API key from:
+
+`https://www.spreshapp.com/app/api-access`
+
 Optional:
 
 ```bash
